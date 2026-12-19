@@ -322,6 +322,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "logic-theory-machine-publication-1956",
+          "label": "Continue to The Logic Theory Machine: A Complex Information Processing System",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -392,6 +400,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "rosenblatt-1958",
+          "label": "Continue to The Perceptron",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -450,6 +466,14 @@
           "type": "chronological",
           "targetId": "rosenblatt-1958",
           "label": "Continue to The Perceptron",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dartmouth-1955",
+          "label": "Travel backward to Dartmouth Artificial Intelligence Proposal",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -522,6 +546,14 @@
           "type": "chronological",
           "targetId": "samuel-checkers-machine-learning-1959",
           "label": "Continue to Some Studies in Machine Learning Using the Game of Checkers",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dartmouth-workshop-1956",
+          "label": "Travel backward to Dartmouth Summer Research Project on Artificial Intelligence",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -799,6 +831,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dendral-documented-1965",
+          "label": "Continue to DENDRAL Documented in Stanford Machine-Induction Research Memo",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -870,6 +910,14 @@
           "label": "Open adjacent same-time record: DENDRAL Documented in Stanford Machine-Induction Research Memo",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eliza-1966",
+          "label": "Continue to ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -947,6 +995,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dendral-64-part-i-1964",
+          "label": "Travel backward to DENDRAL-64 — Part I: Notational Algorithm for Tree Structures",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "shakey-1966",
+          "label": "Continue to Shakey the Robot",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -1020,6 +1084,22 @@
           "label": "Open adjacent same-time record: Shakey the Robot",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eliza-source-code-1965",
+          "label": "Travel backward to ELIZA source code and DOCTOR script documented",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "macqueen-k-means-1967",
+          "label": "Continue to Some methods for classification and analysis of multivariate observations",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -1095,6 +1175,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dendral-documented-1965",
+          "label": "Travel backward to DENDRAL Documented in Stanford Machine-Induction Research Memo",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -1162,6 +1250,14 @@
           "type": "chronological",
           "targetId": "shrdlu-1970",
           "label": "Continue to SHRDLU development period completed",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eliza-1966",
+          "label": "Travel backward to ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -1931,6 +2027,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "backpropagation-1986",
+          "label": "Continue to Learning representations by back-propagating errors",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -1991,6 +2095,14 @@
           "label": "Open adjacent same-time record: Learning representations by back-propagating errors",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "temporal-difference-learning-1988",
+          "label": "Continue to Learning to Predict by the Methods of Temporal Differences",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -2056,6 +2168,14 @@
           "type": "chronological",
           "targetId": "temporal-difference-learning-1988",
           "label": "Continue to Learning to Predict by the Methods of Temporal Differences",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "boltzmann-machine-learning-1985",
+          "label": "Travel backward to A Learning Algorithm for Boltzmann Machines",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -2128,6 +2248,14 @@
           "type": "chronological",
           "targetId": "q-learning-1989",
           "label": "Continue to Learning from Delayed Rewards",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "quinlan-induction-decision-trees-1986",
+          "label": "Travel backward to Induction of decision trees",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -2348,6 +2476,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "support-vector-networks-1995",
+          "label": "Continue to Support-Vector Networks",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -2421,6 +2557,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deep-blue-1997",
+          "label": "Continue to Deep Blue defeats Garry Kasparov",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -2482,6 +2626,14 @@
           "type": "chronological",
           "targetId": "deep-blue-1997",
           "label": "Continue to Deep Blue defeats Garry Kasparov",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "td-gammon-1993",
+          "label": "Travel backward to TD-Gammon — AAAI Fall Symposium Publication Milestone",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -2566,6 +2718,14 @@
           "type": "chronological",
           "targetId": "lstm-1997",
           "label": "Continue to Long Short-Term Memory",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "adaboost-1995",
+          "label": "Travel backward to A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -2977,6 +3137,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deep-belief-nets-2006",
+          "label": "Continue to A Fast Learning Algorithm for Deep Belief Nets",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -2984,6 +3152,70 @@
       "entryOrigin": "lineaige",
       "eventMonth": "2003-02",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "deep-belief-nets-2006",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "A Fast Learning Algorithm for Deep Belief Nets",
+      "displayDate": "July 2006",
+      "eventMonth": "2006-07",
+      "datePrecision": "month",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Geoffrey Hinton, Simon Osindero and Yee-Whye Teh published a learning algorithm for multilayer belief networks in Neural Computation.",
+      "significance": "A research milestone in layer-wise training of deep probabilistic neural networks.",
+      "people": [
+        "Geoffrey Hinton",
+        "Simon Osindero",
+        "Yee-Whye Teh"
+      ],
+      "organizations": [
+        "Neural Computation"
+      ],
+      "technologies": [
+        "Deep belief networks"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific month-level documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "A fast learning algorithm for deep belief nets",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16764513/",
+          "publisher": "Neural Computation / PubMed",
+          "publishedDate": null,
+          "sourceType": "paper",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "neural-probabilistic-language-model-2003",
+          "label": "Travel backward to A Neural Probabilistic Language Model",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "theano-development-start-2008",
+          "label": "Continue to Theano Development and Use Began",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "theano-development-start-2008",
@@ -3054,6 +3286,14 @@
           "type": "chronological",
           "targetId": "imagenet-2009",
           "label": "Continue to ImageNet: A Large-Scale Hierarchical Image Database",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deep-belief-nets-2006",
+          "label": "Travel backward to A Fast Learning Algorithm for Deep Belief Nets",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -3209,6 +3449,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "ibm-watson-jeopardy-2011",
+          "label": "Continue to IBM Watson wins the Jeopardy! challenge",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -3282,6 +3530,14 @@
           "label": "Open adjacent same-time record: IBM Watson wins the Jeopardy! challenge",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alexnet-2012",
+          "label": "Continue to ImageNet Classification with Deep Convolutional Neural Networks",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -3361,6 +3617,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "scikit-learn-first-public-release-2010",
+          "label": "Travel backward to scikit-learn First Public Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dropout-2012",
+          "label": "Continue to Improving neural networks by preventing co-adaptation of feature detectors",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -3436,6 +3708,22 @@
           "label": "Open adjacent same-time record: Improving neural networks by preventing co-adaptation of feature detectors",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "torch7-paper-2011",
+          "label": "Travel backward to Torch7 Described at BigLearn, NIPS Workshop",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "word2vec-2013",
+          "label": "Continue to Efficient Estimation of Word Representations in Vector Space",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -3523,6 +3811,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "ibm-watson-jeopardy-2011",
+          "label": "Travel backward to IBM Watson wins the Jeopardy! challenge",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -3597,6 +3893,14 @@
           "type": "chronological",
           "targetId": "playing-atari-deep-rl-2013",
           "label": "Continue to Playing Atari with Deep Reinforcement Learning",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alexnet-2012",
+          "label": "Travel backward to ImageNet Classification with Deep Convolutional Neural Networks",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -3732,6 +4036,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "xgboost-v0-1-repository-milestone-2014",
+          "label": "Continue to XGBoost v0.1 Repository Milestone",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -3810,6 +4122,14 @@
           "label": "Open adjacent same-time record: XGBoost v0.1 Repository Milestone",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "batch-normalization-2015",
+          "label": "Continue to Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -3890,6 +4210,14 @@
           "type": "chronological",
           "targetId": "caffe-paper-2014",
           "label": "Continue to Caffe Technical Paper",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "auto-encoding-variational-bayes-2013",
+          "label": "Travel backward to Auto-Encoding Variational Bayes Research Publication",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -4501,6 +4829,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gan-2014",
+          "label": "Travel backward to Generative Adversarial Nets",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -4593,6 +4929,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deep-unsupervised-nonequilibrium-thermodynamics-2015",
+          "label": "Continue to Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -4662,6 +5006,14 @@
           "label": "Open adjacent same-time record: Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "u-net-2015",
+          "label": "Continue to U-Net Research Publication",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -4738,6 +5090,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dqn-2015",
+          "label": "Travel backward to Human-level control through deep reinforcement learning (DQN)",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -4809,6 +5169,14 @@
           "type": "chronological",
           "targetId": "yolo-object-detection-2015",
           "label": "Continue to You Only Look Once: Unified, Real-Time Object Detection",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "keras-initial-release-2015",
+          "label": "Travel backward to Keras Initial Public Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -5207,6 +5575,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "cntk-github-public-2016",
+          "label": "Continue to CNTK GitHub Repository Goes Public",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -5276,6 +5652,14 @@
           "label": "Open adjacent same-time record: CNTK GitHub Repository Goes Public",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "pytorch-public-release-2017",
+          "label": "Continue to PyTorch Public Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -5354,6 +5738,14 @@
           "type": "chronological",
           "targetId": "alphago-2016",
           "label": "Continue to Mastering the game of Go with deep neural networks and tree search",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "resnet-2015",
+          "label": "Travel backward to Deep Residual Learning for Image Recognition (ResNet)",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -5532,6 +5924,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphago-lee-sedol-match-2016",
+          "label": "Continue to AlphaGo defeats Lee Sedol",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -5539,6 +5939,78 @@
       "entryOrigin": "lineaige",
       "eventDate": "2016-02-04",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "alphago-lee-sedol-match-2016",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "AlphaGo defeats Lee Sedol",
+      "displayDate": "March 2016",
+      "eventMonth": "2016-03",
+      "datePrecision": "month",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "DeepMind's AlphaGo won its five-game match against Lee Sedol in Seoul in March 2016, with four wins to one.",
+      "significance": "A publicly demonstrated achievement of AI in the game of Go, distinct from AlphaGo's earlier research paper.",
+      "people": [
+        "Lee Sedol"
+      ],
+      "organizations": [
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "AlphaGo"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific month-level documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "AlphaGo",
+          "url": "https://deepmind.google/research/alphago/",
+          "publisher": "Google DeepMind",
+          "publishedDate": null,
+          "sourceType": "other",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Deep Reinforcement Learning",
+          "url": "https://deepmind.google/blog/deep-reinforcement-learning/",
+          "publisher": "Google DeepMind",
+          "publishedDate": null,
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "a3c-asynchronous-methods-2016",
+          "label": "Travel backward to Asynchronous Methods for Deep Reinforcement Learning",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "layer-normalization-2016",
+          "label": "Continue to Layer Normalization",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "xgboost-2016",
@@ -5687,6 +6159,14 @@
           "type": "chronological",
           "targetId": "wavenet-2016",
           "label": "Continue to WaveNet: A generative model for raw audio",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphago-lee-sedol-match-2016",
+          "label": "Travel backward to AlphaGo defeats Lee Sedol",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -5840,6 +6320,14 @@
           "type": "chronological",
           "targetId": "mobilenet-paper-2017",
           "label": "Continue to MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "paddlepaddle-open-source-2016",
+          "label": "Travel backward to PaddlePaddle Open-Source Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -6137,6 +6625,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphazero-2017",
+          "label": "Continue to Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -6217,6 +6713,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "jax-open-source-release-2018",
+          "label": "Continue to JAX Open-Source Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -6289,6 +6793,22 @@
           "type": "chronological",
           "targetId": "jax-open-source-release-2018",
           "label": "Continue to JAX Open-Source Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "onnx-announcement-2017",
+          "label": "Travel backward to Open Neural Network Exchange (ONNX) Announced",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "elmo-2018",
+          "label": "Continue to Deep Contextualized Word Representations",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -6377,6 +6897,22 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "lightgbm-2017",
+          "label": "Travel backward to LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "transformer-xl-2019",
+          "label": "Continue to Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -6452,6 +6988,14 @@
           "type": "chronological",
           "targetId": "openai-generative-pretraining-2018",
           "label": "Continue to Improving language understanding with unsupervised learning",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphazero-2017",
+          "label": "Travel backward to Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -6760,6 +7304,14 @@
           "type": "chronological",
           "targetId": "gpt-2-2019",
           "label": "Continue to Better Language Models and Their Implications (GPT-2)",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "jax-open-source-release-2018",
+          "label": "Travel backward to JAX Open-Source Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -7584,6 +8136,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dall-e-introduction-2021",
+          "label": "Continue to DALL·E research introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -7668,6 +8228,66 @@
       "entryOrigin": "lineaige",
       "eventDate": "2021-01-05",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "dall-e-introduction-2021",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "DALL·E research introduction",
+      "displayDate": "5 January 2021",
+      "eventDate": "2021-01-05",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI introduced DALL·E, a neural model that creates images from written descriptions.",
+      "significance": "An early documented milestone in large-scale text-conditioned image generation.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "DALL·E"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "DALL·E: Creating images from text",
+          "url": "https://openai.com/index/dall-e/",
+          "publisher": "OpenAI",
+          "publishedDate": "2021-01-05",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "pangu-alpha-paper-2021",
+          "label": "Continue to PanGu-α Technical Paper Submission",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "vision-transformer-2020",
+          "label": "Travel backward to An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "pangu-alpha-paper-2021",
@@ -7767,6 +8387,14 @@
           "type": "chronological",
           "targetId": "lamda-2021",
           "label": "Continue to LaMDA Research Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dall-e-introduction-2021",
+          "label": "Travel backward to DALL·E research introduction",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -8138,6 +8766,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dall-e-2-paper-2022",
+          "label": "Continue to DALL·E 2 research preprint",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -8145,6 +8781,69 @@
       "entryOrigin": "lineaige",
       "eventDate": "2022-04-05",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "dall-e-2-paper-2022",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "DALL·E 2 research preprint",
+      "displayDate": "13 April 2022",
+      "eventDate": "2022-04-13",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "The authors submitted Hierarchical Text-Conditional Image Generation with CLIP Latents to arXiv, describing an image-generation architecture using CLIP representations and diffusion-based decoding.",
+      "significance": "Documents the research underlying DALL·E 2; the date is the preprint submission, not a general release date.",
+      "people": [],
+      "organizations": [
+        "OpenAI",
+        "arXiv"
+      ],
+      "technologies": [
+        "DALL·E 2",
+        "CLIP",
+        "Diffusion models"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+          "url": "https://arxiv.org/abs/2204.06125",
+          "publisher": "arXiv",
+          "publishedDate": "2022-04-13",
+          "sourceType": "paper",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "palm-2022",
+          "label": "Travel backward to PaLM Research Publication",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "flamingo-2022",
+          "label": "Continue to Flamingo Research Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "flamingo-2022",
@@ -8205,6 +8904,14 @@
           "type": "chronological",
           "targetId": "opt-175b-2022",
           "label": "Continue to OPT-175B Research Access Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dall-e-2-paper-2022",
+          "label": "Travel backward to DALL·E 2 research preprint",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -8575,6 +9282,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-2023",
+          "label": "Continue to Introducing Claude",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -8646,6 +9361,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "falcon-2023",
+          "label": "Continue to Falcon LLM Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -8702,6 +9425,14 @@
           "type": "chronological",
           "targetId": "falcon-2023",
           "label": "Continue to Falcon LLM Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "llama-public-release-2023",
+          "label": "Travel backward to LLaMA Public Research Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -8771,6 +9502,14 @@
           "type": "chronological",
           "targetId": "ernie-bot-2023",
           "label": "Continue to ERNIE Bot Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-4-2023",
+          "label": "Travel backward to GPT-4 Public Introduction",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -10133,6 +10872,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphafold-3-paper-2024",
+          "label": "Continue to AlphaFold 3 research publication",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -10140,6 +10887,76 @@
       "entryOrigin": "lineaige",
       "eventDate": "2024-04-18",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "alphafold-3-paper-2024",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "AlphaFold 3 research publication",
+      "displayDate": "8 May 2024",
+      "eventDate": "2024-05-08",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Nature published the AlphaFold 3 paper, describing a model for predicting joint structures involving proteins, nucleic acids, small molecules and other biomolecular components.",
+      "significance": "Extends structure prediction beyond individual proteins to complexes and molecular interactions.",
+      "people": [],
+      "organizations": [
+        "Google DeepMind",
+        "Isomorphic Labs",
+        "Nature"
+      ],
+      "technologies": [
+        "AlphaFold 3"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "url": "https://www.nature.com/articles/s41586-024-07487-w",
+          "publisher": "Nature",
+          "publishedDate": "2024-05-08",
+          "sourceType": "paper",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "llama-3-release-2024",
+          "label": "Travel backward to Meta Llama 3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-1-5-pro-gemini-advanced-2024",
+          "label": "Continue to Gemini 1.5 Pro Comes to Gemini Advanced",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-1-5-pro-public-preview-2024",
+          "label": "Continue to Gemini 1.5 Pro Public Preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "gemini-1-5-pro-gemini-advanced-2024",
@@ -10194,6 +11011,22 @@
           "label": "Open adjacent same-time record: Gemini 1.5 Pro Public Preview",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphafold-3-paper-2024",
+          "label": "Travel backward to AlphaFold 3 research publication",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "aya-23-launch-2024",
+          "label": "Continue to Aya 23 Public Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -10264,6 +11097,14 @@
           "type": "chronological",
           "targetId": "aya-23-launch-2024",
           "label": "Continue to Aya 23 Public Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphafold-3-paper-2024",
+          "label": "Travel backward to AlphaFold 3 research publication",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -10366,6 +11207,14 @@
           "type": "chronological",
           "targetId": "gemini-1-5-pro-general-availability-2024",
           "label": "Continue to Gemini 1.5 Pro General Availability on Vertex AI",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-1-5-pro-gemini-advanced-2024",
+          "label": "Travel backward to Gemini 1.5 Pro Comes to Gemini Advanced",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -10996,6 +11845,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemma-scope-release-2024",
+          "label": "Continue to Gemma Scope Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "shieldgemma-initial-release-2024",
+          "label": "Continue to ShieldGemma Initial Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -11056,6 +11921,14 @@
           "label": "Open adjacent same-time record: Gemma Scope Release",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eu-ai-act-enters-force-2024",
+          "label": "Continue to European Union AI Act enters into force",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -11128,6 +12001,22 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-large-2-release-2024",
+          "label": "Travel backward to Mistral Large 2 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eu-ai-act-enters-force-2024",
+          "label": "Continue to European Union AI Act enters into force",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -11198,6 +12087,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eu-ai-act-enters-force-2024",
+          "label": "Continue to European Union AI Act enters into force",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-large-2-release-2024",
+          "label": "Travel backward to Mistral Large 2 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -11205,6 +12110,83 @@
       "entryOrigin": "lineaige",
       "eventDate": "2024-07-31",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "eu-ai-act-enters-force-2024",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "European Union AI Act enters into force",
+      "displayDate": "1 August 2024",
+      "eventDate": "2024-08-01",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "The European Commission announced that the European Union's Artificial Intelligence Act entered into force on 1 August 2024.",
+      "significance": "A documented governance milestone; entry into force is distinct from the later phased application of individual obligations.",
+      "people": [],
+      "organizations": [
+        "European Union",
+        "European Commission"
+      ],
+      "technologies": [
+        "AI governance"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "AI Act enters into force",
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en",
+          "publisher": "European Commission",
+          "publishedDate": "2024-08-01",
+          "sourceType": "government-record",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "shieldgemma-initial-release-2024",
+          "label": "Travel backward to ShieldGemma Initial Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "sarvam2b-2024",
+          "label": "Continue to Sarvam 2B Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemma-2-2b-release-2024",
+          "label": "Travel backward to Gemma 2 2B Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemma-scope-release-2024",
+          "label": "Travel backward to Gemma Scope Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "sarvam2b-2024",
@@ -11265,6 +12247,22 @@
           "type": "chronological",
           "targetId": "command-r-august-refresh-2024",
           "label": "Continue to Command R Series August Refresh",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "eu-ai-act-enters-force-2024",
+          "label": "Travel backward to European Union AI Act enters into force",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "inkubalm-2024",
+          "label": "Continue to InkubaLM Paper Introduction",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -11340,6 +12338,14 @@
           "label": "Open adjacent same-time record: InkubaLM Paper Introduction",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "datagemma-release-2024",
+          "label": "Continue to DataGemma 2B Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -11426,6 +12432,14 @@
           "type": "chronological",
           "targetId": "datagemma-release-2024",
           "label": "Continue to DataGemma 2B Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "sarvam2b-2024",
+          "label": "Travel backward to Sarvam 2B Launch",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -11516,6 +12530,14 @@
           "type": "chronological",
           "targetId": "qwen2-5-2024",
           "label": "Continue to Qwen2.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "command-r-august-refresh-2024",
+          "label": "Travel backward to Command R Series August Refresh",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -11646,6 +12668,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "nobel-physics-neural-networks-2024",
+          "label": "Continue to Nobel Prize in Physics recognizes neural-network research",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -11653,6 +12683,135 @@
       "entryOrigin": "lineaige",
       "eventDate": "2024-09-25",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "nobel-physics-neural-networks-2024",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Nobel Prize in Physics recognizes neural-network research",
+      "displayDate": "8 October 2024",
+      "eventDate": "2024-10-08",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "The Royal Swedish Academy of Sciences announced the 2024 physics prize for John Hopfield and Geoffrey Hinton, recognizing foundational work in neural-network-based machine learning.",
+      "significance": "A formal recognition of important scientific foundations of neural networks.",
+      "people": [
+        "John Hopfield",
+        "Geoffrey Hinton"
+      ],
+      "organizations": [
+        "Royal Swedish Academy of Sciences"
+      ],
+      "technologies": [
+        "Artificial neural networks",
+        "Machine learning"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "The Nobel Prize in Physics 2024 — press release",
+          "url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf#page=1",
+          "publisher": "Nobel Prize",
+          "publishedDate": "2024-10-08",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "llama-3-2-launch-2024",
+          "label": "Travel backward to Llama 3.2 Public Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "nobel-chemistry-protein-design-prediction-2024",
+          "label": "Continue to Nobel Prize in Chemistry recognizes protein design and prediction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "nobel-chemistry-protein-design-prediction-2024",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Nobel Prize in Chemistry recognizes protein design and prediction",
+      "displayDate": "9 October 2024",
+      "eventDate": "2024-10-09",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "The Royal Swedish Academy of Sciences announced the 2024 chemistry prize: one half for David Baker's computational protein design work and the other jointly for Demis Hassabis and John Jumper's protein structure prediction work.",
+      "significance": "Recognizes milestones in computational protein design and AI-assisted structure prediction.",
+      "people": [
+        "David Baker",
+        "Demis Hassabis",
+        "John Jumper"
+      ],
+      "organizations": [
+        "Royal Swedish Academy of Sciences"
+      ],
+      "technologies": [
+        "Computational protein design",
+        "Protein structure prediction"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "The Nobel Prize in Chemistry 2024 — press release",
+          "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1",
+          "publisher": "Nobel Prize",
+          "publishedDate": "2024-10-09",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "nobel-physics-neural-networks-2024",
+          "label": "Travel backward to Nobel Prize in Physics recognizes neural-network research",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemma-aps-release-2024",
+          "label": "Continue to Gemma-APS Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "gemma-aps-release-2024",
@@ -11713,6 +12872,14 @@
           "type": "chronological",
           "targetId": "claude-3-5-sonnet-upgrade-computer-use-beta-2024",
           "label": "Continue to Upgraded Claude 3.5 Sonnet and Computer Use Public Beta",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "nobel-chemistry-protein-design-prediction-2024",
+          "label": "Travel backward to Nobel Prize in Chemistry recognizes protein design and prediction",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -12434,6 +13601,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "paligemma-2-mix-release-2025",
+          "label": "Continue to PaliGemma 2 mix Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -12494,6 +13669,14 @@
           "label": "Open adjacent same-time record: PaliGemma 2 mix Release",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-3-7-sonnet-2025",
+          "label": "Continue to Claude 3.7 Sonnet Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -12567,6 +13750,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-small-3-release-2025",
+          "label": "Travel backward to Mistral Small 3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -12624,6 +13815,14 @@
           "type": "chronological",
           "targetId": "gpt-4-5-2025",
           "label": "Continue to GPT-4.5 Research Preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-3-beta-2025",
+          "label": "Travel backward to Grok 3 Beta Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -12766,6 +13965,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "shieldgemma-2-release-2025",
+          "label": "Continue to ShieldGemma 2 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -12840,6 +14047,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "command-a-2025",
+          "label": "Continue to Command A Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -12911,6 +14126,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "aya-vision-launch-2025",
+          "label": "Travel backward to Aya Vision Public Launch",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "olmo-2-32b-release-2025",
+          "label": "Continue to OLMo 2 32B Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -12971,6 +14202,22 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemma-3-release-2025",
+          "label": "Travel backward to Gemma 3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-small-3-1-release-2025",
+          "label": "Continue to Mistral Small 3.1 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -13027,6 +14274,14 @@
           "type": "chronological",
           "targetId": "mistral-small-3-1-release-2025",
           "label": "Continue to Mistral Small 3.1 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "shieldgemma-2-release-2025",
+          "label": "Travel backward to ShieldGemma 2 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -13100,6 +14355,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "command-a-2025",
+          "label": "Travel backward to Command A Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "txgemma-release-2025",
+          "label": "Continue to TxGemma Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -13162,6 +14433,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "llama-4-scout-maverick-release-2025",
+          "label": "Continue to Llama 4 Scout and Maverick Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -13219,6 +14498,14 @@
           "type": "chronological",
           "targetId": "llama-4-scout-maverick-release-2025",
           "label": "Continue to Llama 4 Scout and Maverick Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-small-3-1-release-2025",
+          "label": "Travel backward to Mistral Small 3.1 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -13280,6 +14567,22 @@
           "type": "chronological",
           "targetId": "dolphingemma-announcement-2025",
           "label": "Continue to DolphinGemma Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-2-5-introduction-2025",
+          "label": "Travel backward to Gemini 2.5 Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-4-1-api-2025",
+          "label": "Continue to GPT-4.1 API Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -13345,6 +14648,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "openai-o3-o4-mini-2025",
+          "label": "Continue to OpenAI o3 and o4-mini Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -13407,6 +14718,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "llama-4-scout-maverick-release-2025",
+          "label": "Travel backward to Llama 4 Scout and Maverick Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -13464,6 +14783,14 @@
           "type": "chronological",
           "targetId": "qwen3-2025",
           "label": "Continue to Qwen3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "dolphingemma-announcement-2025",
+          "label": "Travel backward to DolphinGemma Announcement",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -15039,6 +16366,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "t5gemma-v2-release-2025",
+          "label": "Continue to T5Gemma v2 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -15110,6 +16445,14 @@
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-opus-4-6-2026",
+          "label": "Continue to Claude Opus 4.6 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -15167,6 +16510,14 @@
           "type": "chronological",
           "targetId": "claude-opus-4-6-2026",
           "label": "Continue to Claude Opus 4.6 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-5-2-2025",
+          "label": "Travel backward to GPT-5.2 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -15230,6 +16581,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "qwen3-5-2026",
+          "label": "Continue to Qwen3.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "functiongemma-release-2025",
+          "label": "Travel backward to FunctionGemma 270M Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -15282,6 +16649,22 @@
           "type": "chronological",
           "targetId": "qwen3-2025",
           "label": "Travel backward to Qwen3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-opus-4-6-2026",
+          "label": "Travel backward to Claude Opus 4.6 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-sonnet-4-6-2026",
+          "label": "Continue to Claude Sonnet 4.6 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -15341,6 +16724,14 @@
           "type": "chronological",
           "targetId": "gemini-3-1-pro-2026",
           "label": "Continue to Gemini 3.1 Pro Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "qwen3-5-2026",
+          "label": "Travel backward to Qwen3.5 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -16010,6 +17401,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-6-flash-ga-2026",
+          "label": "Continue to Gemini 3.6 Flash General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16069,6 +17468,14 @@
           "label": "Open adjacent same-time record: Gemini 3.6 Flash General Availability",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-robotics-2-2026",
+          "label": "Continue to Gemini Robotics 2 Introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -16141,6 +17548,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-5-2026",
+          "label": "Travel backward to Grok 4.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16200,6 +17615,14 @@
           "type": "chronological",
           "targetId": "grok-4-6-2026",
           "label": "Continue to Grok 4.6 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-5-flash-lite-ga-2026",
+          "label": "Travel backward to Gemini 3.5 Flash-Lite General Availability",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -16263,6 +17686,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-7-flash-ga-2026",
+          "label": "Continue to Gemini 3.7 Flash General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16321,6 +17752,14 @@
           "label": "Open adjacent same-time record: Gemini 3.7 Flash General Availability",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "weathernext-3-release-2026",
+          "label": "Continue to WeatherNext 3 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -16393,6 +17832,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-6-2026",
+          "label": "Travel backward to Grok 4.6 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16461,6 +17908,14 @@
           "type": "chronological",
           "targetId": "claude-fable-5-1-release-2026",
           "label": "Continue to Claude Fable 5.1 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-pro-ga-2026",
+          "label": "Travel backward to DeepSeek-V4-Pro General Availability",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -16623,6 +18078,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "lyria-3-5-ga-2026",
+          "label": "Continue to Lyria 3.5 General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16682,6 +18145,14 @@
           "label": "Open adjacent same-time record: Lyria 3.5 General Availability",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphagenome-atlas-release-2026",
+          "label": "Continue to AlphaGenome Atlas Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -16765,6 +18236,22 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-8-flash-ga-2026",
+          "label": "Travel backward to Gemini 3.8 Flash General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "meta-muse-announcement-2026",
+          "label": "Continue to Meta introduces Muse",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16836,6 +18323,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-astra-release-2026",
+          "label": "Travel backward to GPT-6 Astra Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -16843,6 +18338,75 @@
       "entryOrigin": "lineaige",
       "eventDate": "2026-09-08",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "meta-muse-announcement-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Meta introduces Muse",
+      "displayDate": "8 September 2026",
+      "eventDate": "2026-09-08",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Meta announced Muse, a personal AI agent powered by Muse Spark.",
+      "significance": "Documents Meta's introduction of an agent-oriented product; the announcement does not establish universal rollout.",
+      "people": [],
+      "organizations": [
+        "Meta"
+      ],
+      "technologies": [
+        "Muse",
+        "Muse Spark"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Muse",
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "publisher": "Meta",
+          "publishedDate": "2026-09-08",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-1-flash-release-2026",
+          "label": "Continue to DeepSeek-V4.1-Flash Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "lyria-3-5-ga-2026",
+          "label": "Travel backward to Lyria 3.5 General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-live-1-release-2026",
+          "label": "Continue to GPT-Live-1 API Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "deepseek-v4-1-flash-release-2026",
@@ -16895,6 +18459,22 @@
           "label": "Open adjacent same-time record: GPT-Live-1 API Release",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "meta-muse-announcement-2026",
+          "label": "Travel backward to Meta introduces Muse",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-8-live-release-2026",
+          "label": "Continue to Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking GA Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -16954,6 +18534,14 @@
           "type": "chronological",
           "targetId": "gemini-3-8-live-release-2026",
           "label": "Continue to Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking GA Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "meta-muse-announcement-2026",
+          "label": "Travel backward to Meta introduces Muse",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -17029,6 +18617,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-1-flash-release-2026",
+          "label": "Travel backward to DeepSeek-V4.1-Flash Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -17090,6 +18686,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "qwen-image-2-1-release-2026",
+          "label": "Continue to Qwen-Image-2.1 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -17097,6 +18701,67 @@
       "entryOrigin": "lineaige",
       "eventDate": "2026-09-17",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "qwen-image-2-1-release-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Qwen-Image-2.1 release",
+      "displayDate": "20 September 2026",
+      "eventDate": "2026-09-20",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "The Qwen team announced Qwen-Image-2.1, combining image creation and editing with native transparency support in a single model.",
+      "significance": "A model release for both image synthesis and editing, including transparent outputs.",
+      "people": [],
+      "organizations": [
+        "Alibaba",
+        "Qwen Team"
+      ],
+      "technologies": [
+        "Qwen-Image-2.1"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation",
+          "url": "https://qwen.ai/blog?id=qwen-image-2.1",
+          "publisher": "Qwen Team",
+          "publishedDate": "2026-09-20",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "antigravity-agent-09-2026-release",
+          "label": "Travel backward to Antigravity Agent 09-2026 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-7-2026",
+          "label": "Continue to Grok 4.7 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "grok-4-7-2026",
@@ -17147,6 +18812,46 @@
           "type": "chronological",
           "targetId": "gemini-3-8-flash-tts-ga-2026",
           "label": "Continue to Gemini 3.8 Flash TTS General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "qwen-image-2-1-release-2026",
+          "label": "Travel backward to Qwen-Image-2.1 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-8-flash-lite-tts-ga-2026",
+          "label": "Continue to Gemini 3.8 Flash-Lite TTS General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-opus-5-5-release-2026",
+          "label": "Continue to Claude Opus 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-sol-release-2026",
+          "label": "Continue to GPT-6 Sol Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-luna-release-2026",
+          "label": "Continue to GPT-6 Luna Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -17209,6 +18914,14 @@
           "label": "Open adjacent same-time record: Gemini 3.8 Flash-Lite TTS General Availability",
           "evidenceState": "navigation-only",
           "evidenceNote": "Navigation only between records whose stored date intervals overlap; no temporal precedence or causality is asserted.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-sonnet-5-5-release-2026",
+          "label": "Continue to Claude Sonnet 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -17281,6 +18994,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-7-2026",
+          "label": "Travel backward to Grok 4.7 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -17339,18 +19060,18 @@
       "relationships": [
         {
           "type": "chronological",
-          "targetId": "gemini-3-8-flash-lite-tts-ga-2026",
-          "label": "Continue to Claude Opus 5.5 from the same-date Gemini record",
-          "evidenceState": "contextual",
-          "evidenceNote": "Chronological traversal only; not asserted as causality, influence, or priority.",
-          "sourceUrls": []
-        },
-        {
-          "type": "chronological",
           "targetId": "claude-sonnet-5-5-release-2026",
           "label": "Continue to Claude Sonnet 5.5 Release",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as causality, influence, or family lineage beyond Anthropic's explicit model-family wording.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-7-2026",
+          "label": "Travel backward to Grok 4.7 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
         }
       ],
@@ -17381,8 +19102,8 @@
         "state": "verified",
         "factualClaim": true,
         "confidence": "high",
-        "note": "OpenAI's first-party GPT-6 announcement and ChatGPT release notes date the introduction to September 22, 2026. No development geography, ancestry, influence, causality, priority, downstream impact, or relationship edge is inferred.",
-        "lastVerified": "2026-10-06T22:02:12+08:00"
+        "note": "Reconciled against the cited original first-party announcement and dated milestone evidence on 19 December 2026. No causal relationship or universal availability is inferred.",
+        "lastVerified": "2026-12-19T13:51:54.195Z"
       },
       "sources": [
         {
@@ -17396,17 +19117,34 @@
           "sourceRole": "claim-evidence"
         },
         {
-          "title": "ChatGPT Release Notes — September 22, 2026",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "title": "OpenAI API changelog: September 22, 2026",
+          "url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-99a06ddef837dc53",
           "publisher": "OpenAI",
           "publishedDate": "2026-09-22",
-          "sourceType": "official-release-notes",
+          "sourceType": "other",
           "primary": true,
           "archivedUrl": null,
           "sourceRole": "corroboration"
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "grok-4-7-2026",
+          "label": "Travel backward to Grok 4.7 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-sonnet-5-5-release-2026",
+          "label": "Continue to Claude Sonnet 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
       "corrections": [],
       "contributor": null,
       "entryOrigin": "lineaige",
@@ -17434,8 +19172,8 @@
         "state": "verified",
         "factualClaim": true,
         "confidence": "high",
-        "note": "OpenAI's first-party GPT-6 announcement and ChatGPT release notes date the introduction to September 22, 2026. No development geography, ancestry, influence, causality, priority, downstream impact, or relationship edge is inferred.",
-        "lastVerified": "2026-10-06T22:02:12+08:00"
+        "note": "Reconciled against the cited original first-party announcement and dated milestone evidence on 19 December 2026. No causal relationship or universal availability is inferred.",
+        "lastVerified": "2026-12-19T13:51:54.195Z"
       },
       "sources": [
         {
@@ -17449,17 +19187,34 @@
           "sourceRole": "claim-evidence"
         },
         {
-          "title": "ChatGPT Release Notes — September 22, 2026",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "title": "OpenAI API changelog: September 22, 2026",
+          "url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-99a06ddef837dc53",
           "publisher": "OpenAI",
           "publishedDate": "2026-09-22",
-          "sourceType": "official-release-notes",
+          "sourceType": "other",
           "primary": true,
           "archivedUrl": null,
           "sourceRole": "corroboration"
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "claude-sonnet-5-5-release-2026",
+          "label": "Continue to Claude Sonnet 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "grok-4-7-2026",
+          "label": "Travel backward to Grok 4.7 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
       "corrections": [],
       "contributor": null,
       "entryOrigin": "lineaige",
@@ -17514,6 +19269,46 @@
           "type": "chronological",
           "targetId": "gpt-6-1-sol-release-2026",
           "label": "Continue to GPT-6.1 Sol Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-luna-release-2026",
+          "label": "Travel backward to GPT-6 Luna Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-3-8-flash-tts-ga-2026",
+          "label": "Travel backward to Gemini 3.8 Flash TTS General Availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-opus-5-5-release-2026",
+          "label": "Travel backward to Claude Opus 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-sol-release-2026",
+          "label": "Travel backward to GPT-6 Sol Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "openai-dots-launch-2026",
+          "label": "Continue to Introducing dots",
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
@@ -17580,6 +19375,14 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-argon-announcement-2026",
+          "label": "Continue to Gemini 4 Argon Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -17627,7 +19430,24 @@
           "archivedUrl": null
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-argon-announcement-2026",
+          "label": "Continue to Gemini 4 Argon Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-sonnet-5-5-release-2026",
+          "label": "Travel backward to Claude Sonnet 5.5 Release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
       "corrections": [],
       "contributor": null,
       "entryOrigin": "lineaige"
@@ -17677,6 +19497,30 @@
           "evidenceState": "contextual",
           "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
           "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "openai-dots-launch-2026",
+          "label": "Travel backward to Introducing dots",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "embeddinggemma-2-2026",
+          "label": "Continue to EmbeddingGemma 2",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-large-4-api-preview-2026",
+          "label": "Continue to Mistral Large 4 API preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
         }
       ],
       "corrections": [],
@@ -17684,6 +19528,203 @@
       "entryOrigin": "lineaige",
       "eventDate": "2026-09-30",
       "historicalLayer": "ai-history"
+    },
+    {
+      "id": "embeddinggemma-2-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "EmbeddingGemma 2",
+      "displayDate": "October 6, 2026",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced EmbeddingGemma 2 on October 6, 2026, an open-weight model that maps text, images, video frames and audio into a shared embedding space.",
+      "significance": "A milestone in multimodal semantic retrieval on edge devices.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "EmbeddingGemma 2"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Reconciled against the cited original first-party announcement and dated milestone evidence on 19 December 2026. No causal relationship or universal availability is inferred.",
+        "lastVerified": "2026-12-19T13:51:54.195Z"
+      },
+      "sources": [
+        {
+          "title": "Bring multimodal semantic search to the edge with EmbeddingGemma 2",
+          "url": "https://developers.googleblog.com/en/google-ai-edge-with-embeddinggemma-2/",
+          "publisher": "Google Developers Blog",
+          "publishedDate": "2026-10-06",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-argon-announcement-2026",
+          "label": "Travel backward to Gemini 4 Argon Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "google-gemini-4-argon-is-now-available-for-developers-2026",
+          "label": "Continue to Gemini 4 Argon is now available for developers.",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-haiku-5-5-release-2026",
+          "label": "Continue to Claude Haiku 5.5 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige",
+      "eventDate": "2026-10-06"
+    },
+    {
+      "id": "mistral-large-4-api-preview-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Mistral Large 4 API preview",
+      "displayDate": "6 October 2026",
+      "eventDate": "2026-10-06",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Mistral introduced Mistral Large 4 and made it available in public API preview, with model weights planned for later release.",
+      "significance": "Separates the initial hosted-model preview from a later weights release.",
+      "people": [],
+      "organizations": [
+        "Mistral AI"
+      ],
+      "technologies": [
+        "Mistral Large 4"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Mistral Large 4",
+          "url": "https://mistral.ai/news/mistral-large-4/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-10-06",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "claude-haiku-5-5-release-2026",
+          "label": "Continue to Claude Haiku 5.5 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-argon-announcement-2026",
+          "label": "Travel backward to Gemini 4 Argon Announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "claude-haiku-5-5-release-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Claude Haiku 5.5 release",
+      "displayDate": "7 October 2026",
+      "eventDate": "2026-10-07",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Anthropic introduced Claude Haiku 5.5, a new version in its smaller Claude model series.",
+      "significance": "Records the dated introduction of Anthropic's compact model generation.",
+      "people": [],
+      "organizations": [
+        "Anthropic"
+      ],
+      "technologies": [
+        "Claude Haiku 5.5"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Claude Haiku 5.5",
+          "url": "https://www.anthropic.com/claude-haiku-5-5",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-10-07",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "mistral-large-4-api-preview-2026",
+          "label": "Travel backward to Mistral Large 4 API preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "google-gemini-4-argon-is-now-available-for-developers-2026",
+          "label": "Continue to Gemini 4 Argon is now available for developers.",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "embeddinggemma-2-2026",
+          "label": "Travel backward to EmbeddingGemma 2",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
     },
     {
       "id": "google-gemini-4-argon-is-now-available-for-developers-2026",
@@ -17720,7 +19761,24 @@
           "archivedUrl": null
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "claude-haiku-5-5-release-2026",
+          "label": "Travel backward to Claude Haiku 5.5 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "xai-introducing-grok-voice-3-0-2026",
+          "label": "Continue to Introducing Grok Voice 3.0",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
       "corrections": [],
       "contributor": null,
       "entryOrigin": "lineaige"
@@ -17760,7 +19818,1666 @@
           "archivedUrl": null
         }
       ],
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "google-gemini-4-argon-is-now-available-for-developers-2026",
+          "label": "Travel backward to Gemini 4 Argon is now available for developers.",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "timestral-2026",
+          "label": "Continue to Timestral",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "timestral-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Timestral",
+      "displayDate": "October 15, 2026",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Mistral announced the release of Timestral on October 15, 2026, describing it as its first family of time-series foundation models.",
+      "significance": "Documents the introduction of Mistral's family of foundation models for time-series data.",
+      "people": [],
+      "organizations": [
+        "Mistral AI"
+      ],
+      "technologies": [
+        "Timestral"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Reconciled against the cited original first-party announcement and dated milestone evidence on 19 December 2026. No causal relationship or universal availability is inferred.",
+        "lastVerified": "2026-12-19T13:51:54.195Z"
+      },
+      "sources": [
+        {
+          "title": "Timestral: Mistral's time-series foundation models",
+          "url": "https://mistral.ai/news/timestral/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-10-15",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "xai-introducing-grok-voice-3-0-2026",
+          "label": "Travel backward to Introducing Grok Voice 3.0",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "cohere-rerank-5-2026",
+          "label": "Continue to Cohere Rerank 5 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige",
+      "eventDate": "2026-10-15"
+    },
+    {
+      "id": "cohere-rerank-5-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Cohere Rerank 5 release",
+      "displayDate": "21 October 2026",
+      "eventDate": "2026-10-21",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Cohere released Rerank 5 in Pro and Fast variants and introduced passage-level relevance selection through Context Focus.",
+      "significance": "A milestone in retrieval models used to select relevant evidence for search and retrieval-augmented generation.",
+      "people": [],
+      "organizations": [
+        "Cohere"
+      ],
+      "technologies": [
+        "Rerank 5",
+        "Rerank 5 Pro",
+        "Rerank 5 Fast"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Announcing Cohere's Rerank 5 Models",
+          "url": "https://docs.cohere.com/changelog/rerank-v5",
+          "publisher": "Cohere",
+          "publishedDate": "2026-10-21",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Introducing Rerank 5",
+          "url": "https://cohere.com/blog/rerank-5",
+          "publisher": "Cohere",
+          "publishedDate": "2026-10-21",
+          "sourceType": "official-announcement",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "timestral-2026",
+          "label": "Travel backward to Timestral",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-1-terra-release-2026",
+          "label": "Continue to GPT-6.1 Terra introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gpt-6-1-terra-release-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GPT-6.1 Terra introduction",
+      "displayDate": "26 October 2026",
+      "eventDate": "2026-10-26",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI introduced GPT-6.1 Terra, with availability rolling out in the API and supported ChatGPT and Codex experiences.",
+      "significance": "A distinct model-family milestone confirmed by the provider's release notes.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "GPT-6.1 Terra"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing GPT-6.1 Terra",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-10-26",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Model Release Notes: October 26, 2026",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-10-26",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "cohere-rerank-5-2026",
+          "label": "Travel backward to Cohere Rerank 5 release",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "genie-4-research-preview-2026",
+          "label": "Continue to Genie 4 research preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "genie-4-research-preview-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Genie 4 research preview",
+      "displayDate": "27 October 2026",
+      "eventDate": "2026-10-27",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google DeepMind announced Genie 4, a world model for interactive simulation, and released it as a research preview for trusted testers.",
+      "significance": "A model-development milestone in interactive world simulation, not a general-availability claim.",
+      "people": [],
+      "organizations": [
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Genie 4"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Genie 4: A new generation of world simulation",
+          "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+          "publisher": "Google DeepMind",
+          "publishedDate": "2026-10-27",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-1-terra-release-2026",
+          "label": "Travel backward to GPT-6.1 Terra introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-carbon-announcement-2026",
+          "label": "Continue to Gemini 4 Carbon controlled rollout",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gemini-4-carbon-announcement-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Gemini 4 Carbon controlled rollout",
+      "displayDate": "28 October 2026",
+      "eventDate": "2026-10-28",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced Gemini 4 Carbon with an initial rollout to a restricted group of cybersecurity defenders through its Fairwind Program.",
+      "significance": "Distinguishes the announcement and constrained access from broader availability.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Gemini 4 Carbon"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Carbon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+          "publisher": "Google",
+          "publishedDate": "2026-10-28",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "genie-4-research-preview-2026",
+          "label": "Travel backward to Genie 4 research preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gr00t-2-research-2026",
+          "label": "Continue to GR00T 2 research introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "openai-images-2-6-2026",
+          "label": "Continue to OpenAI Images 2.6 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gr00t-2-research-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GR00T 2 research introduction",
+      "displayDate": "November 2026",
+      "eventMonth": "2026-11",
+      "datePrecision": "month",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "NVIDIA published research on GR00T 2, a robot foundation-model family that jointly predicts future visual observations and robot actions.",
+      "significance": "Records research on world-action models for robotics; month precision reflects the research page, not a code-release date.",
+      "people": [],
+      "organizations": [
+        "NVIDIA"
+      ],
+      "technologies": [
+        "GR00T 2",
+        "World-action models"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific month-level documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+          "url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+          "publisher": "NVIDIA Research",
+          "publishedDate": null,
+          "sourceType": "other",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-carbon-announcement-2026",
+          "label": "Travel backward to Gemini 4 Carbon controlled rollout",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-crash-dynamics-preview-2026",
+          "label": "Continue to Mistral Crash Dynamics research preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "openai-images-2-6-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "OpenAI Images 2.6 introduction",
+      "displayDate": "4 November 2026",
+      "eventDate": "2026-11-04",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI introduced Images 2.6 for supported image-generation experiences, including animated GIF creation.",
+      "significance": "Documents expanded generative-media capabilities in OpenAI's image system.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "Images 2.6"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Images 2.6",
+          "url": "https://openai.com/index/introducing-images-2-6/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-11-04",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-omni-1-2-flash-2026",
+          "label": "Continue to Gemini Omni 1.2 Flash rollout",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-carbon-announcement-2026",
+          "label": "Travel backward to Gemini 4 Carbon controlled rollout",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gemini-omni-1-2-flash-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Gemini Omni 1.2 Flash rollout",
+      "displayDate": "5 November 2026",
+      "eventDate": "2026-11-05",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced a rollout of Gemini Omni 1.2 Flash, offering 15-second video generation and iterative conversational editing.",
+      "significance": "Records expanded video-generation and editing capabilities in the Gemini family.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Gemini Omni 1.2 Flash"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?cb=71",
+          "publisher": "Google",
+          "publishedDate": "2026-11-05",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "openai-images-2-6-2026",
+          "label": "Travel backward to OpenAI Images 2.6 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-fable-mythos-5-2-2026",
+          "label": "Continue to Claude Fable 5.2 and Mythos 5.2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "claude-fable-mythos-5-2-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Claude Fable 5.2 and Mythos 5.2 introduction",
+      "displayDate": "9 November 2026",
+      "eventDate": "2026-11-09",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Anthropic announced two configurations of the same underlying model: Fable 5.2 with broader access and Mythos 5.2 restricted to qualifying organizations.",
+      "significance": "Records one paired model milestone while preserving the distinction in access policies.",
+      "people": [],
+      "organizations": [
+        "Anthropic"
+      ],
+      "technologies": [
+        "Claude Fable 5.2",
+        "Claude Mythos 5.2"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Claude Fable 5.2 and Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-11-09",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-omni-1-2-flash-2026",
+          "label": "Travel backward to Gemini Omni 1.2 Flash rollout",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-carbon-availability-2026",
+          "label": "Continue to Gemini 4 Carbon broader availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "alphaproof-code-research-2026",
+          "label": "Continue to AlphaProof Code research announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gemini-4-carbon-availability-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Gemini 4 Carbon broader availability",
+      "displayDate": "10 November 2026",
+      "eventDate": "2026-11-10",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced a broader release of Gemini 4 Carbon, including API access for paying developers and enterprises.",
+      "significance": "Marks the transition from restricted testing to wider availability, distinct from the October announcement.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Gemini 4 Carbon"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "publisher": "Google",
+          "publishedDate": "2026-11-10",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "claude-fable-mythos-5-2-2026",
+          "label": "Travel backward to Claude Fable 5.2 and Mythos 5.2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-hydrogen-2026",
+          "label": "Continue to Gemini 4 Hydrogen introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "alphaproof-code-research-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "AlphaProof Code research announcement",
+      "displayDate": "10 November 2026",
+      "eventDate": "2026-11-10",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google DeepMind introduced AlphaProof Code, a framework that combines AI agents with human expertise to support formal verification of software.",
+      "significance": "Documents a research approach applying AI to mathematically rigorous software verification.",
+      "people": [],
+      "organizations": [
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "AlphaProof Code"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing AlphaProof Code",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+          "publisher": "Google DeepMind",
+          "publishedDate": "2026-11-10",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-hydrogen-2026",
+          "label": "Continue to Gemini 4 Hydrogen introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-fable-mythos-5-2-2026",
+          "label": "Travel backward to Claude Fable 5.2 and Mythos 5.2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gemini-4-hydrogen-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Gemini 4 Hydrogen introduction",
+      "displayDate": "12 November 2026",
+      "eventDate": "2026-11-12",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google introduced Gemini 4 Hydrogen, a Gemini model designed for agentic workflows.",
+      "significance": "Records a named model introduction without claiming a universal rollout.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Gemini 4 Hydrogen"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
+          "publisher": "Google",
+          "publishedDate": "2026-11-12",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "alphaproof-code-research-2026",
+          "label": "Travel backward to AlphaProof Code research announcement",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-2-astra-sol-2026",
+          "label": "Continue to GPT-6.2 Astra and Sol introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-carbon-availability-2026",
+          "label": "Travel backward to Gemini 4 Carbon broader availability",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gpt-6-2-astra-sol-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GPT-6.2 Astra and Sol introduction",
+      "displayDate": "17 November 2026",
+      "eventDate": "2026-11-17",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI announced GPT-6.2 Astra and Sol, two models in the GPT-6.2 family, and made them available through supported products and the API.",
+      "significance": "A joint model-generation announcement, without treating both variants as separate historical release dates.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-11-17",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Model Release Notes: November 17, 2026",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-11-17",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-hydrogen-2026",
+          "label": "Travel backward to Gemini 4 Hydrogen introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-neon-2026",
+          "label": "Continue to Gemini 4 Neon introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "genie-4-project-genie-availability-2026",
+          "label": "Continue to Genie 4 becomes available through Project Genie",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gemini-4-neon-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Gemini 4 Neon introduction",
+      "displayDate": "18 November 2026",
+      "eventDate": "2026-11-18",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced Gemini 4 Neon and described access through the Gemini API and other supported surfaces.",
+      "significance": "Records the introduction of another distinct Gemini 4 model.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Gemini 4 Neon"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?linkId=64443115",
+          "publisher": "Google",
+          "publishedDate": "2026-11-18",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-2-astra-sol-2026",
+          "label": "Travel backward to GPT-6.2 Astra and Sol introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "medchembench-2026",
+          "label": "Continue to MedChemBench benchmark introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "genie-4-project-genie-availability-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Genie 4 becomes available through Project Genie",
+      "displayDate": "18 November 2026",
+      "eventDate": "2026-11-18",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Google announced access to a Project Genie experience featuring Genie 4 for eligible subscribers and developer access.",
+      "significance": "Distinguishes actual access expansion from the October research preview.",
+      "people": [],
+      "organizations": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "technologies": [
+        "Genie 4"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Project Genie update featuring Genie 4",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/?type=AI",
+          "publisher": "Google",
+          "publishedDate": "2026-11-18",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "medchembench-2026",
+          "label": "Continue to MedChemBench benchmark introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-2-astra-sol-2026",
+          "label": "Travel backward to GPT-6.2 Astra and Sol introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "medchembench-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "MedChemBench benchmark introduction",
+      "displayDate": "20 November 2026",
+      "eventDate": "2026-11-20",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI announced MedChemBench, a benchmark designed to evaluate AI reasoning on medicinal chemistry problems.",
+      "significance": "Documents evaluation infrastructure rather than asserting that AI has established new clinical treatments.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "MedChemBench"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Can AI help scientists identify promising drug candidates?",
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-11-20",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "genie-4-project-genie-availability-2026",
+          "label": "Travel backward to Genie 4 becomes available through Project Genie",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "glm-5-4-research-2026",
+          "label": "Continue to GLM-5.4 research introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gemini-4-neon-2026",
+          "label": "Travel backward to Gemini 4 Neon introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "glm-5-4-research-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GLM-5.4 research introduction",
+      "displayDate": "23 November 2026",
+      "eventDate": "2026-11-23",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Z.ai described GLM-5.4, its first flagship model using a loop-transformer architecture that repeatedly applies a shared block of layers.",
+      "significance": "Records an architectural research milestone in iterative transformer computation.",
+      "people": [],
+      "organizations": [
+        "Z.ai"
+      ],
+      "technologies": [
+        "GLM-5.4",
+        "Loop Transformer"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+          "url": "https://z.ai/blog/glm-5.4?lang=en",
+          "publisher": "Z.ai",
+          "publishedDate": "2026-11-23",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "medchembench-2026",
+          "label": "Travel backward to MedChemBench benchmark introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-clipstral-2026",
+          "label": "Continue to Mistral Multimodal Embed (Clipstral) introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "mistral-clipstral-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Mistral Multimodal Embed (Clipstral) introduction",
+      "displayDate": "30 November 2026",
+      "eventDate": "2026-11-30",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Mistral introduced Clipstral, an open-weight model that embeds images, video and text in a shared representation.",
+      "significance": "Documents an embedding-model release supporting cross-modal retrieval.",
+      "people": [],
+      "organizations": [
+        "Mistral AI"
+      ],
+      "technologies": [
+        "Clipstral",
+        "Mistral Multimodal Embed"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Mistral Multimodal Embed, aka Clipstral",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-11-30",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "glm-5-4-research-2026",
+          "label": "Travel backward to GLM-5.4 research introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-crash-dynamics-preview-2026",
+          "label": "Continue to Mistral Crash Dynamics research preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "mistral-crash-dynamics-preview-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Mistral Crash Dynamics research preview",
+      "displayDate": "3 December 2026",
+      "eventDate": "2026-12-03",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Mistral announced an early preview of Crashtral, a physics foundation model for crash simulation, with weights planned for a later date.",
+      "significance": "A documented application of foundation models to physical simulation; not a claim of released weights or validated engineering certification.",
+      "people": [],
+      "organizations": [
+        "Mistral AI"
+      ],
+      "technologies": [
+        "Crashtral",
+        "Mistral Crash Dynamics"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-12-03",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "mistral-clipstral-2026",
+          "label": "Travel backward to Mistral Multimodal Embed (Clipstral) introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "cohere-transcribe-2-2026",
+          "label": "Continue to Cohere Transcribe 2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gr00t-2-research-2026",
+          "label": "Travel backward to GR00T 2 research introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "cohere-transcribe-2-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Cohere Transcribe 2 introduction",
+      "displayDate": "7 December 2026",
+      "eventDate": "2026-12-07",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Cohere announced Transcribe 2, an open-weight automatic speech-recognition model family that includes a smaller Nano variant.",
+      "significance": "A milestone in speech-to-text foundation-model availability.",
+      "people": [],
+      "organizations": [
+        "Cohere"
+      ],
+      "technologies": [
+        "Transcribe 2",
+        "Transcribe 2 Nano"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "publisher": "Cohere",
+          "publishedDate": "2026-12-07",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "mistral-crash-dynamics-preview-2026",
+          "label": "Travel backward to Mistral Crash Dynamics research preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-3-astra-2026",
+          "label": "Continue to GPT-6.3 Astra introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gpt-6-3-astra-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GPT-6.3 Astra introduction",
+      "displayDate": "11 December 2026",
+      "eventDate": "2026-12-11",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI introduced GPT-6.3 Astra and documented its rollout in its model release notes.",
+      "significance": "Records the dated introduction of a distinct GPT model generation.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "GPT-6.3 Astra"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-11",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Model Release Notes: December 11, 2026",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-11",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "cohere-transcribe-2-2026",
+          "label": "Travel backward to Cohere Transcribe 2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-1-flash-1214-2026",
+          "label": "Continue to DeepSeek-V4.1-Flash-1214 update",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "DeepSeek-V4.1-Flash-1214 update",
+      "displayDate": "14 December 2026",
+      "eventDate": "2026-12-14",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "DeepSeek announced a new dated revision of V4.1 Flash, deployed across its web, app and API services, with changes to agentic workflows.",
+      "significance": "A documented revision of the existing V4.1 Flash model, not the original model-family birth.",
+      "people": [],
+      "organizations": [
+        "DeepSeek"
+      ],
+      "technologies": [
+        "DeepSeek-V4.1-Flash-1214"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "publisher": "DeepSeek",
+          "publishedDate": "2026-12-14",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Change Log: December 14, 2026",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "publisher": "DeepSeek",
+          "publishedDate": "2026-12-14",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gpt-6-3-astra-2026",
+          "label": "Travel backward to GPT-6.3 Astra introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-5-nano-flash-public-preview-2026",
+          "label": "Continue to Mistral 5 Nano and Flash public preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "claude-conjectures-2026",
+          "label": "Continue to Claude Conjectures catalog introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "mistral-5-nano-flash-public-preview-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Mistral 5 Nano and Flash public preview",
+      "displayDate": "17 December 2026",
+      "eventDate": "2026-12-17",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Mistral made Mistral 5 Nano and Flash available in public preview, as documented in its release notes.",
+      "significance": "Records a paired preview milestone, rather than asserting general availability.",
+      "people": [],
+      "organizations": [
+        "Mistral AI"
+      ],
+      "technologies": [
+        "Mistral 5 Nano",
+        "Mistral 5 Flash"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary sources on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-12-17",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Mistral 5 Nano model record",
+          "url": "https://legal.mistral.ai/ai-governance/models/mistral-5-nano/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-12-17",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Mistral 5 Flash model record",
+          "url": "https://legal.mistral.ai/ai-governance/models/mistral-5-flash/",
+          "publisher": "Mistral AI",
+          "publishedDate": "2026-12-17",
+          "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-1-flash-1214-2026",
+          "label": "Travel backward to DeepSeek-V4.1-Flash-1214 update",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "gpt-live-1-2-2026",
+          "label": "Continue to GPT-Live-1.2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "claude-conjectures-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "Claude Conjectures catalog introduction",
+      "displayDate": "17 December 2026",
+      "eventDate": "2026-12-17",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "Anthropic introduced Claude Conjectures, a catalog of AI-generated scientific hypotheses that have not yet been experimentally confirmed.",
+      "significance": "Records the publication of a hypothesis-generating research resource, not a claim that its conjectures are proven discoveries.",
+      "people": [],
+      "organizations": [
+        "Anthropic"
+      ],
+      "technologies": [
+        "Claude Conjectures"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "publisher": "Anthropic",
+          "publishedDate": "2026-12-17",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "gpt-live-1-2-2026",
+          "label": "Continue to GPT-Live-1.2 introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "deepseek-v4-1-flash-1214-2026",
+          "label": "Travel backward to DeepSeek-V4.1-Flash-1214 update",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
+      "corrections": [],
+      "contributor": null,
+      "entryOrigin": "lineaige"
+    },
+    {
+      "id": "gpt-live-1-2-2026",
+      "recordType": "event",
+      "historicalLayer": "ai-history",
+      "title": "GPT-Live-1.2 introduction",
+      "displayDate": "18 December 2026",
+      "eventDate": "2026-12-18",
+      "datePrecision": "day",
+      "temporalState": "recorded",
+      "status": "VERIFIED RECORD",
+      "summary": "OpenAI introduced GPT-Live-1.2 with streaming, full-duplex video and voice capabilities.",
+      "significance": "A documented milestone in realtime multimodal interaction.",
+      "people": [],
+      "organizations": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "GPT-Live-1.2"
+      ],
+      "verification": {
+        "state": "verified",
+        "factualClaim": true,
+        "confidence": "high",
+        "note": "Verified against the cited primary source on 19 December 2026. The record describes the specific documented milestone, not an inferred date, ranking, causal relationship, or broader availability.",
+        "lastVerified": "2026-12-19T13:51:03.946Z"
+      },
+      "sources": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publisher": "OpenAI",
+          "publishedDate": "2026-12-18",
+          "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
+          "primary": true,
+          "archivedUrl": null
+        }
+      ],
+      "relationships": [
+        {
+          "type": "chronological",
+          "targetId": "claude-conjectures-2026",
+          "label": "Travel backward to Claude Conjectures catalog introduction",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        },
+        {
+          "type": "chronological",
+          "targetId": "mistral-5-nano-flash-public-preview-2026",
+          "label": "Travel backward to Mistral 5 Nano and Flash public preview",
+          "evidenceState": "contextual",
+          "evidenceNote": "Chronological traversal only; not asserted as direct causality.",
+          "sourceUrls": []
+        }
+      ],
       "corrections": [],
       "contributor": null,
       "entryOrigin": "lineaige"
@@ -17788,8 +21505,8 @@
       "relationships": [
         {
           "type": "chronological",
-          "targetId": "gemini-4-argon-announcement-2026",
-          "label": "Travel backward to Gemini 4 Argon Announcement",
+          "targetId": "gpt-live-1-2-2026",
+          "label": "Travel backward to GPT-Live-1.2 introduction",
           "evidenceState": "contextual",
           "evidenceNote": "Navigation into the latest populated verified LINEAiGE record. This target is not asserted to be the latest AI event overall.",
           "sourceUrls": []
