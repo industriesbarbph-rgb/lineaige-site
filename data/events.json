@@ -12533,27 +12533,47 @@
       "verification": {
         "state": "verified",
         "factualClaim": true,
-        "confidence": "high",
-        "note": "Cohere's first-party blog is dated March 11, 2024 and identifies the post as a Product Launch for Command R. Cohere's first-party release notes independently describe Command R as a new LLM for large-scale production workloads and document a 128K context window, RAG/tool-use focus, multilingual capabilities, and research/evaluation weights on Hugging Face. The release-notes page currently displays March 24, 2024, so it is used as corroborating evidence rather than to override the March 11 launch boundary. This candidate does not infer development geography, ancestry, influence, causality, universal priority, or relationship edges.",
-        "lastVerified": "2026-09-23T16:05:00+08:00"
+        "confidence": "medium",
+        "note": "The original Cohere launch blog URL currently redirects to the general blog. Contemporaneous 11 March VentureBeat reporting includes an interview with Cohere's president and reports the release announcement that day; TechTarget's 12 March coverage independently dates introduction to 11 March. Cohere's release notes display 24 March and corroborate the actual model and capabilities, not the earlier day. The developer's research-release model card provides additional technical corroboration. Retain 11 March as the reported public announcement, not a claim about every deployment or checkpoint availability.",
+        "lastVerified": "2026-12-19T23:31:57.325Z"
       },
       "sources": [
         {
-          "title": "Command R: RAG at Production Scale",
-          "url": "https://cohere.com/blog/command-r",
+          "title": "Command R: Retrieval-Augmented Generation at Scale",
+          "url": "https://docs.cohere.com/v2/changelog/command-r-retrieval-augmented-generation-at-production-scale",
           "publisher": "Cohere",
-          "publishedDate": "2024-03-11",
+          "publishedDate": "2024-03-24",
           "sourceType": "official-announcement",
           "sourceRole": "claim-evidence",
           "primary": true,
           "archivedUrl": null
         },
         {
-          "title": "Command R: Retrieval-Augmented Generation at Scale",
-          "url": "https://docs.cohere.com/changelog/command-r-retrieval-augmented-generation-at-production-scale",
-          "publisher": "Cohere",
-          "publishedDate": "2024-03-24",
-          "sourceType": "official-announcement",
+          "title": "Cohere releases powerful Command-R language model for enterprise use",
+          "url": "https://venturebeat.com/business/cohere-releases-powerful-command-r-language-model-for-enterprise-use",
+          "publisher": "VentureBeat",
+          "publishedDate": "2024-03-11",
+          "sourceType": "news",
+          "sourceRole": "corroboration",
+          "primary": false,
+          "archivedUrl": null
+        },
+        {
+          "title": "Cohere tackles some generative AI challenges with Command-R",
+          "url": "https://www.techtarget.com/news/Cohere-tackles-some-generative-AI-challenges-with-Command-R/834874/",
+          "publisher": "TechTarget",
+          "publishedDate": "2024-03-12",
+          "sourceType": "news",
+          "sourceRole": "corroboration",
+          "primary": false,
+          "archivedUrl": null
+        },
+        {
+          "title": "Cohere Labs Command-R model card",
+          "url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01",
+          "publisher": "Cohere Labs",
+          "publishedDate": null,
+          "sourceType": "other",
           "sourceRole": "corroboration",
           "primary": true,
           "archivedUrl": null
@@ -12577,7 +12597,14 @@
           "sourceUrls": []
         }
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "date": "2026-12-20",
+          "previousValue": "Primary blog URL: https://cohere.com/blog/command-r",
+          "note": "The original URL now redirects. Replaced with first-party release notes and contemporaneous reporting that confirms the March 11 announcement date; retained the different first-party release-note date as a separate evidence date.",
+          "sourceUrl": "https://docs.cohere.com/v2/changelog/command-r-retrieval-augmented-generation-at-production-scale"
+        }
+      ],
       "contributor": null,
       "entryOrigin": "lineaige",
       "eventDate": "2024-03-11",
@@ -12666,8 +12693,8 @@
         "state": "verified",
         "factualClaim": true,
         "confidence": "high",
-        "note": "Cohere's first-party launch post is dated April 4, 2024, identifies the post as a Product Launch, introduces Command R+, and states that it was available first on Microsoft Azure. Cohere's current first-party model documentation independently identifies command-r-plus-04-2024 as the April 2024 Command R+ model and documents its 128K context and complex RAG/multi-step tool-use positioning. This candidate does not infer development geography, ancestry, influence, causality, universal priority, or relationship edges.",
-        "lastVerified": "2026-09-23T17:06:00+08:00"
+        "note": "Cohere's dated launch article and Microsoft's 4 April 2024 Azure announcement independently support the release and Azure availability. Cohere's model documentation corroborates the specific April 2024 model identity.",
+        "lastVerified": "2026-12-19T23:31:57.325Z"
       },
       "sources": [
         {
@@ -12686,6 +12713,16 @@
           "publisher": "Cohere",
           "publishedDate": null,
           "sourceType": "other",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
+        },
+        {
+          "title": "Announcing Cohere Command R+, now available on Azure",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-cohere-command-r-now-available-on-azure/4103512",
+          "publisher": "Microsoft",
+          "publishedDate": "2024-04-04",
+          "sourceType": "official-announcement",
           "sourceRole": "corroboration",
           "primary": true,
           "archivedUrl": null
@@ -16200,19 +16237,19 @@
         "state": "verified",
         "factualClaim": true,
         "confidence": "high",
-        "note": "Curated major-gap admission from a dated first-party release or announcement. No geography, causal ancestry, influence, priority, or downstream relationship is inferred.",
-        "lastVerified": "2026-10-02T10:53:20Z"
+        "note": "Cohere's dated official release notes directly confirm the 2025-03-13 model release; the exact release identity is distinguished from other Command models. The current canonical source replaces the previously stored blog URL.",
+        "lastVerified": "2026-12-19T23:31:57.325Z"
       },
       "sources": [
         {
-          "title": "Command A Release",
-          "url": "https://cohere.com/blog/command-a",
+          "title": "Announcing Command A",
+          "url": "https://docs.cohere.com/v2/changelog/command-a",
           "publisher": "Cohere",
           "publishedDate": "2025-03-13",
           "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
           "primary": true,
-          "archivedUrl": null,
-          "sourceRole": "claim-evidence"
+          "archivedUrl": null
         }
       ],
       "relationships": [
@@ -16233,7 +16270,14 @@
           "sourceUrls": []
         }
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "date": "2026-12-20",
+          "previousValue": "Source URL: https://cohere.com/blog/command-a",
+          "note": "Replace the earlier blog URL with the dated official release-note page.",
+          "sourceUrl": "https://docs.cohere.com/v2/changelog/command-a"
+        }
+      ],
       "contributor": null,
       "entryOrigin": "lineaige",
       "historicalLayer": "ai-history"
@@ -19278,19 +19322,29 @@
         "state": "verified",
         "factualClaim": true,
         "confidence": "high",
-        "note": "Curated major-gap admission from a dated first-party release or announcement. No geography, causal ancestry, influence, priority, or downstream relationship is inferred.",
-        "lastVerified": "2026-10-02T10:53:20Z"
+        "note": "Cohere's dated official release notes directly confirm the 2026-05-20 model release; the exact release identity is distinguished from other Command models. The current canonical source replaces the previously stored blog URL.",
+        "lastVerified": "2026-12-19T23:31:57.325Z"
       },
       "sources": [
         {
-          "title": "Command A+ Release",
-          "url": "https://cohere.com/blog/command-a-plus",
+          "title": "Announcing Cohere's Command A+",
+          "url": "https://docs.cohere.com/v2/changelog/command-a-plus-05-2026",
           "publisher": "Cohere",
           "publishedDate": "2026-05-20",
           "sourceType": "official-announcement",
+          "sourceRole": "claim-evidence",
           "primary": true,
-          "archivedUrl": null,
-          "sourceRole": "claim-evidence"
+          "archivedUrl": null
+        },
+        {
+          "title": "Cohere Releases Command A+ for Sovereign AI",
+          "url": "https://cohere.com/blog/cohere-releases-command-a-plus",
+          "publisher": "Cohere",
+          "publishedDate": "2026-05-20",
+          "sourceType": "official-announcement",
+          "sourceRole": "corroboration",
+          "primary": true,
+          "archivedUrl": null
         }
       ],
       "relationships": [
@@ -19311,7 +19365,14 @@
           "sourceUrls": []
         }
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "date": "2026-12-20",
+          "previousValue": "Source URL: https://cohere.com/blog/command-a-plus",
+          "note": "Replace the earlier blog URL with the dated official release-note page.",
+          "sourceUrl": "https://docs.cohere.com/v2/changelog/command-a-plus-05-2026"
+        }
+      ],
       "contributor": null,
       "entryOrigin": "lineaige",
       "historicalLayer": "ai-history"
