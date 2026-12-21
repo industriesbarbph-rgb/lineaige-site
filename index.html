@@ -815,16 +815,33 @@ body{
     0 1px 2px rgba(0,0,0,.95);
   mix-blend-mode:screen;
 }
+/* The deployment marker loops from the illuminated dot back toward the L. */
 #brandMarker::before{
   content:"";
   position:absolute;
   right:50%;
   top:1px;
-  transform:translateY(-50%);
+  transform:translateY(-.5px);
+  box-sizing:border-box;
   width:25px;
-  height:1px;
-  background:rgba(239,249,255,.72);
-  box-shadow:0 0 6px rgba(195,232,255,.20);
+  height:12px;
+  border:1px solid rgba(239,249,255,.72);
+  border-right:0;
+  border-radius:6px 0 0 6px;
+  background:transparent;
+  clip-path:polygon(0 0,100% 0,100% 25%,calc(100% - 9px) 25%,calc(100% - 9px) 100%,0 100%);
+  pointer-events:none;
+}
+#brandMarker .brand-hook-arrow{
+  position:absolute;
+  top:9.5px;
+  right:calc(50% + 10px);
+  width:5px;
+  height:5px;
+  border-top:1px solid rgba(239,249,255,.72);
+  border-right:1px solid rgba(239,249,255,.72);
+  transform:rotate(45deg);
+  pointer-events:none;
 }
 #brandMarker::after{
   content:"";
@@ -839,10 +856,10 @@ body{
   box-shadow:0 0 7px rgba(204,237,255,.26);
 }
 #brandMarker:hover::before,
-#brandMarker:focus-visible::before{
-  width:29px;
-  background:rgba(255,255,255,.96);
-  box-shadow:0 0 8px rgba(202,236,255,.30);
+#brandMarker:focus-visible::before,
+#brandMarker:hover .brand-hook-arrow,
+#brandMarker:focus-visible .brand-hook-arrow{
+  border-color:rgba(255,255,255,.96);
 }
 #brandMarker:focus-visible{
   outline:none;
@@ -1340,7 +1357,7 @@ body{
   <section class="glass-pillar" aria-label="LINEAiGE">
     <div class="core-light"></div>
 
-    <button class="brand" id="brandMarker" type="button" aria-label="LINEAiGE deployment marker"><span>L
+    <button class="brand" id="brandMarker" type="button" aria-label="LINEAiGE deployment marker"><i class="brand-hook-arrow" aria-hidden="true"></i><span>L
 I
 N
 E
