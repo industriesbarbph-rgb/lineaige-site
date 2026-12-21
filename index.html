@@ -1301,6 +1301,11 @@ body{
   visibility:visible;
   pointer-events:auto;
 }
+@media(min-width:701px){
+  .chronological-sweep .data-node{width:var(--w);max-width:none}
+}
+.chronological-sweep .data-node.is-space-constrained{overflow:hidden}
+.axis-traveler.is-at-event{filter:blur(1.5px);}
 .chronological-sweep .data-node.is-current .node-glass{
   border-color:rgba(208,239,255,.88);
   box-shadow:inset 0 1px 1px rgba(255,255,255,.14),0 0 15px rgba(184,226,255,.18);
@@ -2028,6 +2033,8 @@ let reducedMotion=motionPreference.matches;
 const traveler=document.getElementById('axisTraveler');
 const playback=document.getElementById('timelinePlayback');
 let cardSlots=[];
+let sweepRecords=[];
+let streamLayout=null;
 let sweepFrame=0;
 let sweepPass=0;
 let sweepElapsed=0;
@@ -2056,104 +2063,157 @@ function timelineRecords(){
     .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
 }
 
-function temporalBuckets(records,count){
-  const currentYear=new Date().getFullYear();
-  const earliest=1956;
-  const span=Math.max(1,currentYear-earliest+1);
-  const buckets=Array.from({length:count},()=>[]);
-
-  records.forEach(r=>{
-    const year=getYearFromRecord(r);
-    if(!year) return;
-    const age=currentYear-Math.max(earliest,Math.min(currentYear,year));
-    const index=Math.min(count-1,Math.floor((age/span)*count));
-    buckets[index].push(r);
-  });
-
-  /* Every record is assigned exactly once to one temporal stream. */
-  return buckets.filter(bucket=>bucket.length);
+/* Distribute current cards over real, non-overlapping lanes.
+   The phone retains its one readable column; larger screens fill the width. */
+function streamGeometry(){
+  const mode=viewportMode();
+  const {top:mobileTop,bottom:mobileBottom}=mobileHistoryBounds();
+  const top=mode==='mobile'?mobileTop:nowYPx()+48;
+  const bottom=Math.max(top+1,mode==='mobile'?mobileBottom:window.innerHeight-44);
+  const spine=document.getElementById('timeRuler').getBoundingClientRect().left;
+  if(mode==='mobile')return {mode,top,bottom,spine,gap:6,lanes:[{center:0,width:0}]};
+  const left=spine+34,right=window.innerWidth-14,columnGap=12;
+  const available=Math.max(1,right-left);
+  const minWidth=mode==='tablet'?138:168;
+  const count=Math.max(1,Math.min(7,Math.floor((available+columnGap)/(minWidth+columnGap))));
+  const width=Math.min(225,Math.floor((available-(count-1)*columnGap)/count));
+  const actual=count*width+(count-1)*columnGap;
+  const start=left+(available-actual)/2;
+  const lanes=Array.from({length:count},(_,index)=>({center:start+index*(width+columnGap)+width/2,width}));
+  return {mode,top,bottom,spine,gap:8,lanes};
 }
 
 function recordYPx(r){
-  const currentYear=new Date().getFullYear();
-  const year=getYearFromRecord(r);
-  if(!year) return window.innerHeight*.5;
-  const y=historicalY(year,currentYear);
-  return Math.max(y,nowYPx()+48);
+  const y=historicalY(getYearFromRecord(r),new Date().getFullYear());
+  return Math.max(y,streamLayout.top);
+}
+
+/* Every lane is packed against actual card heights; when full, an older
+   visible card gives way before the next event arrives. */
+function laneUsage(index){
+  const items=cardSlots.filter(s=>s.lane===index);
+  return items.reduce((sum,s)=>sum+s.height,0)+Math.max(0,items.length-1)*streamLayout.gap;
+}
+function findLane(height){
+  const maxHeight=streamLayout.bottom-streamLayout.top;
+  let best=-1,bestUsed=Infinity;
+  streamLayout.lanes.forEach((_,index)=>{
+    const used=laneUsage(index);
+    const extra=cardSlots.some(s=>s.lane===index)?streamLayout.gap:0;
+    if(used+extra+height<=maxHeight+.5 && used<bestUsed){best=index;bestUsed=used}
+  });
+  return best;
+}
+function evictionCandidate(incoming){
+  if(!cardSlots.length)return null;
+  /* Keep a founding-era anchor and the most recent cards when room permits.
+     Among older cards, retire the most redundant position on the timeline. */
+  const keepRecent=Math.min(4,Math.max(0,cardSlots.length-3));
+  const recent=new Set(cardSlots.slice(cardSlots.length-keepRecent));
+  const first=cardSlots[0];
+  let choices=cardSlots.filter(s=>!recent.has(s)&&s!==first);
+  if(!choices.length)choices=cardSlots.filter(s=>!recent.has(s));
+  if(!choices.length)choices=cardSlots.slice();
+  const incomingYear=getYearFromRecord(incoming);
+  let best=choices[0],bestGap=Infinity;
+  for(const s of choices){
+    const year=getYearFromRecord(s.el._record);
+    let gap=Math.abs(incomingYear-year);
+    for(const other of cardSlots){
+      if(other!==s)gap=Math.min(gap,Math.abs(getYearFromRecord(other.el._record)-year));
+    }
+    if(gap<bestGap){bestGap=gap;best=s}
+  }
+  return best;
+}
+function removeStreamCard(slot){
+  if(sweepCurrent===slot)setSweepCurrent(null);
+  const index=cardSlots.indexOf(slot);
+  if(index>=0)cardSlots.splice(index,1);
+  slot.el.remove();
+  slot.linkPath?.remove();slot.linkDot?.remove();
 }
 
 function layoutCardSlots(){
-  if(!cardSlots.length) return;
-
-  const mode=viewportMode();
-  const items=cardSlots
-    .map(slot=>({slot,desired:recordYPx(slot.el._record),height:slot.el.offsetHeight}))
-    .sort((a,b)=>a.desired-b.desired);
-
+  if(!streamLayout)return;
+  const {mode,top,bottom,spine,gap,lanes}=streamLayout;
+  const positions=new Map();
+  lanes.forEach((lane,index)=>{
+    const items=cardSlots.filter(s=>s.lane===index)
+      .map(slot=>({slot,desired:recordYPx(slot.el._record),height:slot.height}))
+      .sort((a,b)=>a.desired-b.desired||String(b.slot.el._record.date).localeCompare(String(a.slot.el._record.date)));
+    const placed=[];
+    items.forEach((item,k)=>{
+      const min=k===0?top+item.height/2:placed[k-1]+items[k-1].height/2+gap+item.height/2;
+      placed[k]=Math.max(item.desired,min);
+    });
+    if(items.length){
+      const k=items.length-1;
+      placed[k]=Math.min(placed[k],bottom-items[k].height/2);
+      for(let m=k-1;m>=0;m--)placed[m]=Math.min(placed[m],placed[m+1]-items[m+1].height/2-gap-items[m].height/2);
+    }
+    items.forEach((item,k)=>{
+      positions.set(item.slot,placed[k]);
+      item.slot.el.style.setProperty('--record-y',placed[k]+'px');
+      if(mode!=='mobile')item.slot.el.style.setProperty('--x',lane.center+'px');
+    });
+  });
 
   const links=document.getElementById('mobileLinks');
-  if(mode!=='mobile'){
-    if(links) links.replaceChildren();
-    items.forEach(item=>item.slot.el.style.setProperty('--record-y',item.desired+'px'));
-    return;
-  }
-
-  const {top,bottom}=mobileHistoryBounds();
-  const gap=10;
-  const placed=[];
-  items.forEach((item,index)=>{
-    const minCenter=index===0?top+item.height/2:placed[index-1]+items[index-1].height/2+gap+item.height/2;
-    placed[index]=Math.max(item.desired,minCenter);
-  });
-  if(items.length){
-    placed[items.length-1]=Math.min(placed[items.length-1],bottom-items[items.length-1].height/2);
-    for(let i=items.length-2;i>=0;i--){
-      placed[i]=Math.min(placed[i],placed[i+1]-items[i+1].height/2-gap-items[i].height/2);
-    }
-  }
-  items.forEach((item,index)=>item.slot.el.style.setProperty('--record-y',placed[index]+'px'));
-
-  if(links){
-    links.replaceChildren();
-    links.setAttribute('viewBox','0 0 '+window.innerWidth+' '+window.innerHeight);
-    const spine=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--spine-x'));
-    const ns='http://www.w3.org/2000/svg';
-    items.forEach((item,index)=>{
-      const r=item.slot.el._record;
-      const y=historicalY(getYearFromRecord(r),new Date().getFullYear());
-      const x=item.slot.el.getBoundingClientRect().left;
-      const middle=spine+(x-spine)*.52;
-      const path=document.createElementNS(ns,'path');
-      path.setAttribute('d',`M ${spine} ${y} L ${middle} ${y} L ${middle+5} ${placed[index]} L ${x} ${placed[index]}`);
-      const dot=document.createElementNS(ns,'circle');
-      dot.setAttribute('cx',spine);dot.setAttribute('cy',y);dot.setAttribute('r','2.6');
-      item.slot.linkPath=path;
-      item.slot.linkDot=dot;
-      path.classList.toggle('is-reached',!!item.slot.reached);
-      dot.classList.toggle('is-reached',!!item.slot.reached);
-      links.append(path,dot);
-    });
+  if(!links)return;
+  links.replaceChildren();
+  if(mode!=='mobile')return;
+  links.setAttribute('viewBox','0 0 '+window.innerWidth+' '+window.innerHeight);
+  const ns='http://www.w3.org/2000/svg';
+  for(const slot of cardSlots){
+    const y=historicalY(getYearFromRecord(slot.el._record),new Date().getFullYear());
+    const x=slot.el.getBoundingClientRect().left;
+    const middle=spine+(x-spine)*.48;
+    const center=positions.get(slot);
+    const path=document.createElementNS(ns,'path');
+    path.setAttribute('d',`M ${spine} ${y} L ${middle} ${y} L ${middle+5} ${center} L ${x} ${center}`);
+    const dot=document.createElementNS(ns,'circle');
+    dot.setAttribute('cx',spine);dot.setAttribute('cy',y);dot.setAttribute('r','2.4');
+    path.classList.add('is-reached');dot.classList.add('is-reached');
+    if(slot===sweepCurrent){path.classList.add('is-current');dot.classList.add('is-current')}
+    slot.linkPath=path;slot.linkDot=dot;
+    links.append(path,dot);
   }
 }
 
-// Measure the longest possible title in each stream at the actual phone width.
-// Choose only a number of streams that fits, while preserving every record in a stream.
-function mobileBuckets(records){
-  const probe=document.createElement('button');
-  probe.className='data-node';probe.type='button';probe.tabIndex=-1;
-  probe.setAttribute('aria-hidden','true');probe.style.visibility='hidden';
-  probe.innerHTML='<div class="node-glass"><div class="meta"><span class="dot"></span><span class="date"></span><span class="kind"></span></div><div class="title"></div></div>';
-  field.appendChild(probe);
-  const heights=new Map();
-  records.forEach(r=>{assignRecord(probe,r);heights.set(r.id,probe.offsetHeight);});
-  probe.remove();
-  const {top,bottom}=mobileHistoryBounds();
-  for(let count=7;count>=1;count--){
-    const buckets=temporalBuckets(records,count);
-    const required=buckets.reduce((n,b)=>n+Math.max(...b.map(r=>heights.get(r.id))),0)+Math.max(0,buckets.length-1)*10;
-    if(required<=bottom-top || count===1)return buckets;
+function revealStreamRecord(record){
+  if(!record || !streamLayout)return null;
+  const el=document.createElement('button');
+  el.className='data-node';el.type='button';
+  el.innerHTML='<div class="node-glass"><div class="meta"><span class="dot"></span><span class="date"></span><span class="kind"></span></div><div class="title"></div></div>';
+  assignRecord(el,record);
+  if(streamLayout.mode!=='mobile')el.style.setProperty('--w',streamLayout.lanes[0].width+'px');
+  el.addEventListener('click',()=>openTimelineRecord(el));
+  if(supportsHover){
+    el.addEventListener('pointerenter',()=>{sweepHovered=true});
+    el.addEventListener('pointerleave',()=>{sweepHovered=false});
   }
-  return [records];
+  field.appendChild(el);
+  let height=el.offsetHeight;
+  const maxHeight=streamLayout.bottom-streamLayout.top;
+  if(height>maxHeight){
+    /* Only extremely short viewports can reach this path. The full title
+       and source remain available in the card's detail drawer. */
+    el.style.maxHeight=maxHeight+'px';
+    el.classList.add('is-space-constrained');
+    height=Math.min(el.offsetHeight,maxHeight);
+  }
+  let lane=findLane(height);
+  while(lane<0 && cardSlots.length){
+    removeStreamCard(evictionCandidate(record));
+    lane=findLane(height);
+  }
+  if(lane<0)lane=0;
+  const slot={el,height,lane,linkPath:null,linkDot:null};
+  cardSlots.push(slot);
+  layoutCardSlots();
+  el.classList.add('is-reached');
+  return slot;
 }
 
 function cardMeta(r){
@@ -2196,15 +2256,6 @@ function openTimelineRecord(el){
   drawer.classList.add('open');
 }
 
-function setSlotReached(slot,reached){
-  slot.reached=reached;
-  slot.el.classList.toggle('is-reached',reached);
-  if(reached)slot.el.removeAttribute('aria-hidden');
-  else slot.el.setAttribute('aria-hidden','true');
-  if(slot.linkPath)slot.linkPath.classList.toggle('is-reached',reached);
-  if(slot.linkDot)slot.linkDot.classList.toggle('is-reached',reached);
-}
-
 function setSweepCurrent(slot){
   if(sweepCurrent===slot)return;
   if(sweepCurrent){
@@ -2213,6 +2264,7 @@ function setSweepCurrent(slot){
     sweepCurrent.linkDot?.classList.remove('is-current');
   }
   sweepCurrent=slot;
+  traveler.classList.toggle('is-at-event',!!slot);
   if(slot){
     slot.el.classList.add('is-current');
     slot.linkPath?.classList.add('is-current');
@@ -2220,74 +2272,84 @@ function setSweepCurrent(slot){
   }
 }
 
-/* One verified record from every time bucket is shown per journey.
-   Consecutive journeys advance through every bucket's complete inventory. */
-function buildSweepPass(){
+function clearStreamCards(){
   setSweepCurrent(null);
+  cardSlots=[];
+  field.replaceChildren();
+  document.getElementById('mobileLinks')?.replaceChildren();
+}
+
+/* Every verified historical event is queued once in each journey, not one
+   representative per era. Clusters reveal in rapid chronological batches. */
+function buildSweepPass(){
+  clearStreamCards();
   sweepSegments=[];
   sweepArrivals=[];
   sweepArrivalIndex=0;
   sweepElapsed=0;
   sweepLastTime=null;
-  cardSlots.forEach(slot=>{
-    slot.index=(slot.startIndex+sweepPass)%slot.bucket.length;
-    assignRecord(slot.el,slot.bucket[slot.index]);
-    setSlotReached(slot,reducedMotion);
-  });
-  layoutCardSlots();
-  if(!cardSlots.length || reducedMotion){
+  field.dataset.sweepPass=String(sweepPass+1);
+  field.dataset.sweepRevealed='0';
+  if(!sweepRecords.length || reducedMotion){
     traveler.classList.remove('is-running');
+    if(reducedMotion){
+      const years=new Map();
+      for(const record of sweepRecords)years.set(getYearFromRecord(record),record);
+      for(const record of years.values())revealStreamRecord(record);
+    }
     return;
   }
 
   const year=new Date().getFullYear();
   const startY=historicalY(1956,year);
   const todayY=Math.min(startY-1,document.getElementById('nowMarker').getBoundingClientRect().top);
-  const travelMs=15000;
+  const travelMs=12000;
+  const eventMs=420;
   const msPerPx=travelMs/Math.max(1,startY-todayY);
   let at=0;
   let y=startY;
-  const pushSegment=(target,duration,slot=null)=>{
+  const pushSegment=(target,duration,record=null)=>{
     if(duration>0){
-      sweepSegments.push({from:y,to:target,start:at,end:at+duration,slot});
+      sweepSegments.push({from:y,to:target,start:at,end:at+duration,record});
       at+=duration;
     }
     y=target;
   };
   const moveTo=target=>pushSegment(target,Math.abs(y-target)*msPerPx);
 
-  const stops=cardSlots.map(slot=>({
-    slot,
-    y:Math.max(todayY,Math.min(startY,historicalY(getYearFromRecord(slot.el._record),year)))
-  })).sort((a,b)=>b.y-a.y || String(a.slot.el._record.date).localeCompare(String(b.slot.el._record.date)));
-
-  stops.forEach(stop=>{
-    moveTo(stop.y);
-    sweepArrivals.push({at,slot:stop.slot});
-    pushSegment(stop.y,1500,stop.slot);
+  sweepRecords.forEach(record=>{
+    const anchor=Math.max(todayY,Math.min(startY,historicalY(getYearFromRecord(record),year)));
+    moveTo(anchor);
+    sweepArrivals.push({at,record});
+    pushSegment(anchor,eventMs,record);
   });
   moveTo(todayY);
-  pushSegment(todayY,2600);
+  pushSegment(todayY,2200);
   sweepDuration=at;
   traveler.classList.add('is-running');
   renderSweep(0);
 }
 
+let sweepSegmentIndex=0;
 function renderSweep(elapsed){
+  if(elapsed===0)sweepSegmentIndex=0;
   while(sweepArrivalIndex<sweepArrivals.length && sweepArrivals[sweepArrivalIndex].at<=elapsed){
-    setSlotReached(sweepArrivals[sweepArrivalIndex].slot,true);
-    sweepArrivalIndex++;
+    const arrival=sweepArrivals[sweepArrivalIndex++];
+    revealStreamRecord(arrival.record);
+    field.dataset.sweepRevealed=String(sweepArrivalIndex);
   }
-  const segment=sweepSegments.find(s=>elapsed<s.end)||sweepSegments[sweepSegments.length-1];
+  while(sweepSegmentIndex<sweepSegments.length-1 && elapsed>=sweepSegments[sweepSegmentIndex].end)sweepSegmentIndex++;
+  const segment=sweepSegments[sweepSegmentIndex];
   if(!segment)return;
   const f=Math.max(0,Math.min(1,(elapsed-segment.start)/Math.max(1,segment.end-segment.start)));
   const y=segment.from+(segment.to-segment.from)*f;
   traveler.style.setProperty('--travel-y',y+'px');
-  setSweepCurrent(segment.slot);
+  const slot=segment.record?cardSlots.find(s=>s.el._record.id===segment.record.id)||null:null;
+  setSweepCurrent(slot);
 }
 
 function sweepTick(time){
-  if(!cardSlots.length || reducedMotion)return;
+  if(!sweepRecords.length || reducedMotion)return;
   if(sweepLastTime===null)sweepLastTime=time;
   const delta=Math.min(100,Math.max(0,time-sweepLastTime));
   sweepLastTime=time;
@@ -2318,56 +2380,16 @@ function rebuildTimelineCards(){
   if(!field)return;
   cancelAnimationFrame(sweepFrame);
   sweepHovered=false;
-  setSweepCurrent(null);
-  cardSlots=[];
-  field.replaceChildren();
-
-  const records=timelineRecords();
-  if(!records.length){
-    traveler.classList.remove('is-running');
-    const links=document.getElementById('mobileLinks');
-    if(links)links.replaceChildren();
-    field.dataset.recordCount='0';
-    return;
-  }
-
-  const mode=viewportMode();
-  const targetCount=mode==='mobile'?7:(mode==='tablet'?9:12);
-  const buckets=mode==='mobile'?mobileBuckets(records):temporalBuckets(records,targetCount);
-  const lanes=mode==='mobile'?[73]:(mode==='tablet'?[43,68,88]:[38,55,72,89]);
-
-  buckets.forEach((bucket,index)=>{
-    const el=document.createElement('button');
-    el.className='data-node';
-    el.type='button';
-    const lane=index%lanes.length;
-    const slotHash=hash('temporal-slot-'+index);
-    const width=mode==='mobile'?138:(mode==='tablet'?142+((slotHash>>>5)%12):172+((slotHash>>>5)%28));
-    el.style.setProperty('--x',lanes[lane]+'%');
-    el.style.setProperty('--w',width+'px');
-    el.innerHTML='<div class="node-glass"><div class="meta"><span class="dot"></span><span class="date"></span><span class="kind"></span></div><div class="title"></div></div>';
-    const sorted=bucket.slice().sort((a,b)=>String(a.date||'').localeCompare(String(b.date||''))||String(a.id).localeCompare(String(b.id)));
-    const startIndex=index===buckets.length-1?0:(index===0?sorted.length-1:Math.floor(sorted.length/2));
-    const slot={el,bucket:sorted,startIndex,index:0,reached:false,linkPath:null,linkDot:null};
-    assignRecord(el,sorted[0]);
-    el.addEventListener('click',()=>openTimelineRecord(el));
-    if(supportsHover){
-      el.addEventListener('pointerenter',()=>{sweepHovered=true});
-      el.addEventListener('pointerleave',()=>{sweepHovered=false});
-    }
-    field.appendChild(el);
-    cardSlots.push(slot);
-  });
-
-  const panelIds=new Set(cardSlots.flatMap(slot=>slot.bucket.map(r=>r.id)));
-  field.dataset.recordCount=String(panelIds.size);
-  field.setAttribute('aria-label',panelIds.size+' verified LINEAiGE historical records available across chronological journeys');
-  if(panelIds.size!==records.length){
-    console.error('LINEAiGE panel corpus mismatch',{expected:records.length,actual:panelIds.size});
-  }
+  streamLayout=streamGeometry();
+  sweepRecords=timelineRecords().sort((a,b)=>String(a.date||'').localeCompare(String(b.date||''))||String(a.id).localeCompare(String(b.id)));
+  const ids=new Set(sweepRecords.map(r=>r.id));
+  field.dataset.recordCount=String(ids.size);
+  field.dataset.sweepTotal=String(sweepRecords.length);
+  field.setAttribute('aria-label',ids.size+' verified LINEAiGE historical records shown in every chronological journey');
+  if(ids.size!==sweepRecords.length)console.error('LINEAiGE duplicate records in sweep', {events:sweepRecords.length,unique:ids.size});
   updatePlayback();
   buildSweepPass();
-  if(!reducedMotion)sweepFrame=requestAnimationFrame(sweepTick);
+  if(sweepRecords.length&&!reducedMotion)sweepFrame=requestAnimationFrame(sweepTick);
 }
 
 motionPreference.addEventListener('change',event=>{
