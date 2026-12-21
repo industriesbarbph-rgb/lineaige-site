@@ -1239,6 +1239,8 @@ body{
   }
   .year-tick.birth-year .year-label{color:#f2f6fa;font-weight:700}
   .year-tick .tick-tip{display:none}
+  /* Lift TODAY toward the rotating future year while leaving the timeline and wordmark in place. */
+  .now-marker{top:max(calc(var(--now-y) - 5dvh), calc(9.36dvh + 24px), 48px)}
   .now-copy{left:16px;gap:3px}
   .now-copy strong{font-size:10px;letter-spacing:.12em}
   .now-copy .now-date{font-size:11px;color:#e9f3fa}
