@@ -1208,7 +1208,7 @@ body{
   font-size:9px;font-weight:700;letter-spacing:.08em;line-height:1;
   color:#f2f6fa;white-space:nowrap;
 }
-.mobile-brand,.mobile-years,.mobile-links{display:none}
+.mobile-years,.mobile-links{display:none}
 .year-record-link{
   display:block;padding:10px 11px;color:#eff5fa;text-decoration:none;
   border:1px solid rgba(220,235,245,.18);border-radius:10px;background:rgba(255,255,255,.045);
@@ -1241,22 +1241,16 @@ body{
   .now-copy strong{font-size:10px;letter-spacing:.12em}
   .now-copy .now-date{font-size:11px;color:#e9f3fa}
   .now-copy #nowClock{font-size:9px;color:#becbd7}
-  #brandMarker{display:none}
-  .mobile-brand{
-    display:block;position:fixed;z-index:25;left:calc(var(--spine-x) + 17px);top:calc(var(--now-y) + 28px);
-    margin:0;padding:0;border:0;white-space:nowrap;background:transparent;color:#f1f5f8;
-    font:600 15px/1.3 Georgia,"Times New Roman",serif;letter-spacing:.07em;cursor:pointer;
-  }
-  .mobile-brand::before{content:"";position:absolute;left:-17px;width:12px;height:1px;top:50%;background:#c9dbe8}
-  .mobile-brand::after{content:"";position:absolute;left:-19px;width:5px;height:5px;top:50%;transform:translateY(-50%);border-radius:50%;background:#edf7ff}
-  .mobile-brand .mobile-ai{color:#82b6ff}
+  /* Restore the original illuminated vertical LINEAiGE wordmark. */
+  .glass-pillar{z-index:21}
+  #brandMarker{left:50%;right:auto;width:max-content;transform:translateX(-50%)}
   .mobile-years{
     display:inline-flex;align-items:center;justify-content:center;position:fixed;z-index:25;right:12px;
     top:calc(var(--now-y) + 22px);padding:7px 10px;min-height:32px;
     border:1px solid rgba(220,234,245,.35);border-radius:999px;
     background:#101923;color:#eff5fa;font:600 10px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap;
   }
-  .mobile-brand:focus-visible,.mobile-years:focus-visible,.year-tick:focus-visible,.future-group:focus-visible{outline:2px solid #cbe8ff;outline-offset:3px}
+  .mobile-years:focus-visible,.year-tick:focus-visible,.future-group:focus-visible{outline:2px solid #cbe8ff;outline-offset:3px}
   .cube-zone{--cube:clamp(42px,12vw,58px);left:auto;right:25px;top:20px;animation:none;transform:none}
   .mobile-links{display:block;position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;overflow:hidden}
   .mobile-links path{fill:none;stroke:rgba(185,211,230,.62);stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
@@ -1291,7 +1285,6 @@ body{
 }
 @media(max-width:350px){
   :root{--spine-x:65px;--mobile-card-left:calc(var(--spine-x) + 28px);--mobile-card-right:10px}
-  .mobile-brand{font-size:13px}
   .mobile-years{right:10px;padding:7px 8px}
   .data-node .title{font-size:13.5px}
   .node-glass{padding:8px 9px 9px}
@@ -1352,7 +1345,6 @@ E
 G
 E</span></button>
   </section>
-  <button class="mobile-brand" id="mobileBrandMarker" type="button" aria-label="LINEAiGE deployment marker">LINE<span class="mobile-ai">Ai</span>GE</button>
   <button class="mobile-years" id="mobileYears" type="button">Browse years</button>
 
       <div class="cube-zone" id="cubeZone" aria-label="LINEAiGE navigation cube">
@@ -2244,7 +2236,6 @@ if(cubeZone){
 
 drawerClose.addEventListener('click',()=>{drawer.classList.remove('open');clearFutureDrawer()});
 if(brandMarker) brandMarker.addEventListener('click',openDeploymentMarker);
-document.getElementById('mobileBrandMarker').addEventListener('click',openDeploymentMarker);
 document.getElementById('mobileYears').addEventListener('click',()=>openMobileYearBrowser());
 document.addEventListener('keydown',e=>{if(e.key==='Escape')drawer.classList.remove('open')});
 </script>
